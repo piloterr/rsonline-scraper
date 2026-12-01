@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [RS Online Product API](#rs-online-product-api) | `/v2/rsonline/product` | 2 | Read one RS Online UK product URL, including the RS stock number, manufacturer part, and pound price. |
-| [RS Online Search API](#rs-online-search-api) | `/v2/rsonline/search` | 2 | Search RS Online UK by keyword or category. Pound prices keep the amount printed on the page. |
+| [RS Online Product API](#rs-online-product-api) | `/v2/rsonline/product` | 3 | Read one RS Online UK product URL, including the RS stock number, manufacturer part, and pound price. |
+| [RS Online Search API](#rs-online-search-api) | `/v2/rsonline/search` | 3 | Search RS Online UK by keyword or category. Pound prices keep the amount printed on the page. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one RS Online UK product URL, including the RS stock number, manufacturer part, and pound price.
 
-`GET | POST https://api.piloterr.com/v2/rsonline/product` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/rsonline/product` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -241,7 +241,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search RS Online UK by keyword or category. Pound prices keep the amount printed on the page.
 
-`GET | POST https://api.piloterr.com/v2/rsonline/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/rsonline/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -432,7 +432,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/rsonline/product` **2**, `/v2/rsonline/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/rsonline/product` **3**, `/v2/rsonline/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the RS Online API return?
 
@@ -471,9 +471,9 @@ Use Piloterr from your own language with a typed client:
 - [Jobs Scraper API](https://github.com/piloterr/jobs-scraper)
 - [About You Scraper API](https://github.com/piloterr/aboutyou-scraper)
 - [Action Scraper API](https://github.com/piloterr/action-scraper)
+- [Adidas Scraper API](https://github.com/piloterr/adidas-scraper)
+- [Aeromotors Scraper API](https://github.com/piloterr/aeromotors-scraper)
 - [Aldi Scraper API](https://github.com/piloterr/aldi-scraper)
-- [Alibaba Scraper API](https://github.com/piloterr/alibaba-scraper)
-- [AliExpress Scraper API](https://github.com/piloterr/aliexpress-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
